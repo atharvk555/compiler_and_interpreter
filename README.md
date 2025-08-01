@@ -43,7 +43,11 @@ It is a simple, dynamic, interpreted language designed for educational purposes.
 
 ```bash
 go run main.go
+```
 
+## What you can do
+
+```bash
 >> let add = fn(x, y) { x + y; };
 >> add(2, 3);
 5
@@ -53,4 +57,7 @@ let newAdder = fn(x) {
 };
 
 let addTwo = newAdder(2);
-addTwo(5); // => 7
+addTwo(5);
+7
+```
+
